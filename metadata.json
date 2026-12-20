@@ -1,0 +1,17 @@
+{
+    "uuid": "shake-cursor@tylerlmelton",
+    "name": "Shake Cursor",
+    "author": "tylerlmelton",
+    "version": "1.0.0",
+    "url": "https://github.com/tylerlmelton/shake-cursor",
+    "description": "COSMIC-style shake-to-find cursor: rapidly shaking your mouse smoothly enlarges the cursor proportionally as you shake, using crisp high-resolution cursor sprites.",
+    "cinnamon-version": [
+        "5.6",
+        "5.8",
+        "6.0",
+        "6.2",
+        "6.4",
+        "6.6",
+        "6.8"
+    ]
+}

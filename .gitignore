@@ -1,0 +1,14 @@
+# Editor & OS temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build / packaging artifacts
+*.zip
+*.tar.gz
+*.tgz
+dist/
