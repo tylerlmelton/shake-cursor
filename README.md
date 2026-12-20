@@ -2,6 +2,8 @@
 
 A COSMIC-style shake-to-find cursor extension for **Cinnamon** (`5.6`–`6.8+`). Rapidly shaking your mouse smoothly and steadily enlarges the cursor for as long as you keep shaking—making it effortless to spot on high-resolution or multi-monitor setups—then eases it cleanly back to normal size when you stop.
 
+![Shake Cursor Demo](screenshots/shake-cursor.webp)
+
 ## Features
 
 - **Steady, Proportional Growth** — Starts seamlessly from `1.0x` with no sudden jump and climbs smoothly as you keep shaking, all the way up to your configured maximum scale (`1.5x`–`16.0x`).
