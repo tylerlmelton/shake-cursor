@@ -1,0 +1,8 @@
+cinnamon-extension-shake-cursor (1.1.0) noble; urgency=medium
+
+  * Release v1.1.0 with Debian packaging for Launchpad PPA builds.
+  * Install extension system-wide to /usr/share/cinnamon/extensions/shake-cursor@tylerlmelton.
+  * Support both Cinnamon 6.6.x (CommonJS require) and Cinnamon 6.8+ (GJS Extension imports)
+    with top-most global.stage overlay rendering and steady proportional scaling up to 16x.
+
+ -- Tyler Melton <tylerlmelton@gmail.com>  Mon, 28 Dec 2026 19:00:00 -0600

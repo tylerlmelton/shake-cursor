@@ -1,0 +1,27 @@
+Source: cinnamon-extension-shake-cursor
+Section: x11
+Priority: optional
+Maintainer: Tyler Melton <tylerlmelton@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/tylerlmelton/shake-cursor
+Vcs-Git: https://github.com/tylerlmelton/shake-cursor.git
+Vcs-Browser: https://github.com/tylerlmelton/shake-cursor
+Rules-Requires-Root: no
+
+Package: cinnamon-extension-shake-cursor
+Architecture: all
+Depends:
+ ${misc:Depends},
+ cinnamon (>= 5.6),
+Description: COSMIC-style shake-to-find cursor extension for Cinnamon
+ Shake Cursor is a Cinnamon desktop extension (shake-cursor@tylerlmelton)
+ that smoothly and steadily enlarges your mouse cursor as you shake it,
+ making it easy to locate on high-resolution or multi-monitor setups.
+ .
+ Features include steady proportional scaling up to 16x, a built-in Xcursor
+ binary loader for razor-sharp high-resolution theme pointers, an optional
+ live cursor mode mirroring the active cursor sprite, top-most global.stage
+ rendering without mutating system cursor-size, smart gesture filtering to
+ ignore straight flicks and held-button drags, and zero idle CPU usage via
+ Meta.IdleMonitor.

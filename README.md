@@ -1,4 +1,4 @@
-# Shake Cursor v1.0.0 (`shake-cursor@tylerlmelton`)
+# Shake Cursor v1.1.0 (`shake-cursor@tylerlmelton`)
 
 A COSMIC-style shake-to-find cursor extension for **Cinnamon** (`5.6`–`6.8+`). Rapidly shaking your mouse smoothly and steadily enlarges the cursor for as long as you keep shaking—making it effortless to spot on high-resolution or multi-monitor setups—then eases it cleanly back to normal size when you stop.
 
@@ -66,12 +66,13 @@ cjs -I . tests/test.js
 
 ## File Overview
 
-- `metadata.json` — Extension manifest (`shake-cursor@tylerlmelton`, v1.0.0)
+- `metadata.json` — Extension manifest (`shake-cursor@tylerlmelton`, v1.1.0)
 - `settings-schema.json` — Cinnamon Extension Settings UI schema
 - `extension.js` — Main lifecycle, `global.stage` Clutter overlay, animation loop, and idle monitor
 - `shakeDetector.js` — Gesture detection engine (turning angles, tortuosity, amplitude, speed)
 - `xcursorLoader.js` — Pure-GJS Xcursor theme resolver and binary parser
 - `install.sh` — Installer supporting `--copy`, `--symlink`, and `--uninstall`
+- `debian/` — Debian/Launchpad PPA packaging for `cinnamon-extension-shake-cursor`
 - `tests/test.js` — Standalone `cjs` syntax, CommonJS/GJS compatibility, Xcursor, and gesture tests
 
 ## License

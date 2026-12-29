@@ -2,6 +2,12 @@
 
 All notable changes to **Shake Cursor** (`shake-cursor@tylerlmelton`) will be documented in this file.
 
+## [1.1.0] - 2026-12-28
+
+### Added
+- Debian packaging (`debian/`) for Launchpad PPA builds as `cinnamon-extension-shake-cursor`, installing system-wide to `/usr/share/cinnamon/extensions/shake-cursor@tylerlmelton`.
+- Demo recording (`screenshots/shake-cursor.webp`) embedded in `README.md`.
+
 ## [1.0.0] - 2026-12-19
 
 ### Added

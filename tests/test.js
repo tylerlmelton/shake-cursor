@@ -24,7 +24,7 @@ function readText(relPath) {
 // 1. Validate JSON manifests
 let meta = JSON.parse(readText('metadata.json'));
 assert(meta.uuid === 'shake-cursor@tylerlmelton', 'Unexpected UUID in metadata.json');
-assert(meta.version === '1.0.0', 'Expected version 1.0.0 in metadata.json');
+assert(meta.version === '1.1.0', 'Expected version 1.1.0 in metadata.json');
 assert(Array.isArray(meta['cinnamon-version']) && meta['cinnamon-version'].includes('6.6') && meta['cinnamon-version'].includes('6.8'),
     'metadata.json must include Cinnamon 6.6 and 6.8');
 

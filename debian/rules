@@ -1,0 +1,24 @@
+#!/usr/bin/make -f
+
+EXT_UUID := shake-cursor@tylerlmelton
+PKGDIR := $(CURDIR)/debian/cinnamon-extension-shake-cursor
+EXTDIR := $(PKGDIR)/usr/share/cinnamon/extensions/$(EXT_UUID)
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	# Pure Cinnamon JS/JSON extension; no compilation step required
+
+override_dh_auto_test:
+	# Skip automated tests during package build
+
+override_dh_auto_install:
+	install -d "$(EXTDIR)"
+	install -m 0644 \
+		extension.js \
+		metadata.json \
+		settings-schema.json \
+		shakeDetector.js \
+		xcursorLoader.js \
+		"$(EXTDIR)/"
